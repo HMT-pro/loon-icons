@@ -1,12 +1,12 @@
 # Loon Icons
 
-Personal Loon policy-group icon set. Author: Miles[https://github.com/HMT-pro]
+Personal Loon policy-group icon set. Author: Miles[https://github.com/MilesLabPro]
 
 ## 一键导入 Loon
-https://www.nsloon.com/openloon/import?iconset=https://cdn.jsdelivr.net/gh/HMT-pro/loon-icons@main/icons.json
+https://www.nsloon.com/openloon/import?iconset=https://cdn.jsdelivr.net/gh/MilesLabPro/loon-icons@main/icons.json
 
 图标包 JSON 直链：
-https://cdn.jsdelivr.net/gh/HMT-pro/loon-icons@main/icons.json
+https://cdn.jsdelivr.net/gh/MilesLabPro/loon-icons@main/icons.json
 
 ## 内容与鸣谢
 - `chuixueyun.png`：吹雪云 (ChuiXue) logo，取自其官方 Telegram 频道头像。
